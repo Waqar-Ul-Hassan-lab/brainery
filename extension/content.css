@@ -1,0 +1,23 @@
+#brainery-overlay {
+  position: fixed; inset: 0; z-index: 2147483647;
+  background: rgba(4,7,15,0.7); backdrop-filter: blur(8px);
+  display: flex; align-items: flex-start; justify-content: center; padding-top: 18vh;
+  font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+.brainery-card {
+  width: min(560px, 92vw);
+  background: #0a0e18; color: #e7ecf3;
+  border: 1px solid #1a2030; border-radius: 16px; padding: 14px;
+  box-shadow: 0 30px 80px -20px rgba(0,0,0,0.8), 0 0 60px rgba(93,184,255,0.2);
+}
+#brainery-q {
+  width: 100%; background: transparent; color: #e7ecf3;
+  border: 0; outline: none; font-size: 18px; padding: 10px 6px;
+  border-bottom: 1px solid #1a2030;
+}
+#brainery-results { list-style: none; margin: 8px 0 0; padding: 0; max-height: 50vh; overflow: auto; }
+#brainery-results li { padding: 10px 8px; border-radius: 10px; cursor: pointer; }
+#brainery-results li:hover { background: #11172a; }
+#brainery-results .t { font-size: 14px; }
+#brainery-results .u { font: 11px ui-monospace, monospace; color: #7e8aa3; margin-top: 2px; }
+.brainery-hint { font: 10px ui-monospace, monospace; color: #5db8ff; letter-spacing: 0.2em; text-transform: uppercase; text-align: right; margin-top: 6px; }
